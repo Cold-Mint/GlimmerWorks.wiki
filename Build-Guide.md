@@ -1,5 +1,3 @@
-# GlimmerWorks Build Guide
-
 This document explains how to build **GlimmerWorks** on different platforms.
 
 ---
@@ -36,3 +34,46 @@ sudo apt install git cmake clang ninja-build
 ```
 sudo pacman -S --needed git cmake clang ninja
 ```
+---
+
+Clone the repository:
+
+```
+git clone https://github.com/Cold-Mint/GlimmerWorks.git
+cd GlimmerWorks 
+```
+Build with CMake Release
+```
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+cd build
+ninja
+```
+Debug Build
+
+```
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug
+cd build
+ninja
+```
+Run the program
+```
+./GlimmerWorks
+```
+
+Build tar.xz Package
+```
+chmod +x build.sh
+./build.sh
+```
+Running these commands will execute the build script, which automatically packages the compiled binary
+and all required resources into a compressed archive, for example:
+```
+GlimmerWorks_0.1.0_Debug_linux.tar.xz
+```
+
+This archive can be easily shared with other players or testers —
+they only need to extract it and run the included executable to start playing,
+without having to rebuild the project themselves.
+
+
+## Android Build
