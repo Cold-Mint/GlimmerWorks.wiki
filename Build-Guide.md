@@ -77,3 +77,80 @@ without having to rebuild the project themselves.
 
 
 ## Android Build
+
+### Requirements
+
+| Tool | Minimum Version | Notes |
+|------|-----------------|-------|
+| CMake | 3.28+ | Build system |
+| C++ Compiler | C++26 support | GCC / Clang |
+| Git | Any | Used for dependency fetching |
+| Ninja | Any | Optional, but faster than make|
+| Android Studio | Any | Recommended to install the latest version|
+
+> After installing Android Studio, open SDK Manager → SDK Tools, and make sure the following components are checked:
+> * NDK (Side by side)
+> * CMake
+> * Android SDK Command-line Tools
+
+### Set Up Environment Variables
+
+Assuming the NDK is installed at the default path:
+```
+export ANDROID_NDK_HOME=$HOME/Android/Sdk/ndk/<version>
+```
+
+You can add this line to your shell configuration file for convenience:
+
+#### Fedora / RHEL
+
+Add it to ~/.bash_profile
+
+#### Ubuntu / Debian / Arch
+
+Add it to ~/.bashrc or ~/.zshrc
+
+---
+
+#### Windows (PowerShell):
+
+Add it to your PowerShell profile, for example:
+
+```
+notepad $PROFILE
+```
+
+Then insert the line:
+```
+setx ANDROID_NDK_HOME "C:\Users\<YourName>\AppData\Local\Android\Sdk\ndk\<version>"
+```
+
+### Create a Build Directory
+
+Create a dedicated build directory for Android builds:
+
+```
+mkdir build-android
+cd build-android
+```
+
+### Configure CMake Toolchain
+
+Run the following command to generate your Android build files (using arm64-v8a as an example):
+
+```
+cmake .. \
+  -DCMAKE_TOOLCHAIN_FILE=$ANDROID_NDK_HOME/build/cmake/android.toolchain.cmake \
+  -DANDROID_ABI=arm64-v8a \
+  -DANDROID_PLATFORM=android-24 \
+  -DCMAKE_BUILD_TYPE=Release \
+  -G Ninja
+```
+
+### Build the Project
+
+Compile the project with:
+
+```
+ninja
+```
