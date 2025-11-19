@@ -13,6 +13,9 @@ This document explains how to build **GlimmerWorks** on different platforms.
 | Git | Any | Used for dependency fetching |
 | Ninja | Any | Optional, but faster than make|
 
+
+> Compiling on a linux system requires ensuring that the SDL build dependencies are complete. [sdl-build-dependencies](https://github.com/libsdl-org/SDL/blob/main/docs/README-linux.md#build-dependencies)
+
 ### Fedora / RHEL
 
 Fedora 40+
