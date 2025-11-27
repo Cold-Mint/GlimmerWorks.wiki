@@ -157,3 +157,28 @@ Compile the project with:
 ```
 ninja
 ```
+
+You will get the file `libGlimmerWorks.so`. In the following steps, we will install it into the Android project.
+
+### Clone Android Project
+```
+https://github.com/Cold-Mint/GlimmerWorksForAndroid.git
+```
+### Install the so library to the Android project
+
+Set the script execution permission
+```
+chmod +x install.sh
+```
+Install the so library
+```
+./install.sh <android project path>
+```
+
+The so library can also be uninstalled.
+```
+chmod +x uninstall.sh
+./uninstall.sh <android project path>
+```
+
+After installation is complete, open android studio to compile the apk.
