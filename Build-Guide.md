@@ -17,11 +17,12 @@ This document explains how to build **GlimmerWorks** on different platforms.
 > Compiling on a linux system requires ensuring that the SDL build dependencies are complete. [sdl-build-dependencies](https://github.com/libsdl-org/SDL/blob/main/docs/README-linux.md#build-dependencies)
 
 ### Fedora / RHEL
-
+> If your Fedora version still uses the classic dnf command, simply replace dnf5 with dnf.
 Fedora 40+
 ```
 sudo dnf5 install git cmake clang ninja-build
 ```
+
 
 Fedora 39
 ```
@@ -45,6 +46,10 @@ Clone the repository:
 git clone https://github.com/Cold-Mint/GlimmerWorks.git
 cd GlimmerWorks 
 ```
+
+>If Ninja is not installed, CMake will fall back to Make.
+In that case, replace ninja with make -j$(nproc).
+
 Build with CMake Release
 ```
 cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
@@ -141,6 +146,8 @@ cd build-android
 
 Run the following command to generate your Android build files (using arm64-v8a as an example):
 
+>Supported ABIs: arm64-v8a (recommended).
+Other ABIs such as armeabi-v7a or x86_64 are not currently tested.
 
 Debug
 
