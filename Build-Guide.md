@@ -203,3 +203,20 @@ chmod +x uninstall.sh
 ```
 
 After installation is complete, open android studio to compile the apk.
+
+## Windows Build
+
+### Donwload:
+
+[Jetbrains Clion](https://www.jetbrains.com/clion/)
+
+Clion will help you build your project.
+
+### Clone the repository:
+
+```
+git clone https://github.com/Cold-Mint/GlimmerWorks.git
+```
+
+Clion will automatically execute CMakeLists.txt
+
