@@ -24,11 +24,7 @@ If you would like to contribute — even something small — we truly appreciate
 
 Here you’ll find:
 
-Build Guides for Linux, and Android
-
-> This wiki currently provides build guides for Linux and Android.
-Windows build instructions are not yet available —
-if you have experience building on Windows, your contributions would be greatly appreciate
+Build Guides for Linux, Windows and Android
 
 System overviews such as world generation, biomes, rendering, and gameplay architecture
 
