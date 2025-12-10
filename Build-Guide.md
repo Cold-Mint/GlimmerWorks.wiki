@@ -206,13 +206,13 @@ After installation is complete, open android studio to compile the apk.
 
 ## Windows Build
 
-### Donwload:
+### Donwload
 
 [Jetbrains Clion](https://www.jetbrains.com/clion/)
 
 Clion will help you build your project.
 
-### Clone the repository:
+### Clone the repository
 
 ```
 git clone https://github.com/Cold-Mint/GlimmerWorks.git
