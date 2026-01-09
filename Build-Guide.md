@@ -12,8 +12,6 @@ This document explains how to build **GlimmerWorks** on different platforms.
 | C++ Compiler | C++26 support | GCC / Clang |
 | Git | Any | Used for dependency fetching |
 | Ninja | Any | Optional, but faster than make|
-| protobuf-devel | Any | Required during cmake compilation. |
-| protobuf-compiler | Any | Used to compile proto into c++ code. |
 
 
 > Compiling on a linux system requires ensuring that the SDL build dependencies are complete. [sdl-build-dependencies](https://github.com/libsdl-org/SDL/blob/main/docs/README-linux.md#build-dependencies)
@@ -22,23 +20,23 @@ This document explains how to build **GlimmerWorks** on different platforms.
 > If your Fedora version still uses the classic dnf command, simply replace dnf5 with dnf.
 Fedora 40+
 ```
-sudo dnf5 install git cmake clang ninja-build protobuf-devel protobuf-compiler
+sudo dnf5 install git cmake clang ninja-build
 ```
 
 
 Fedora 39
 ```
-sudo dnf install git cmake clang ninja-build protobuf-devel protobuf-compiler
+sudo dnf install git cmake clang ninja-build
 ```
 ### Ubuntu / Debian
 
 ```
 sudo apt update
-sudo apt install git cmake clang ninja-build protobuf-devel protobuf-compiler
+sudo apt install git cmake clang ninja-build
 ```
 ### Arch Linux / Manjaro
 ```
-sudo pacman -S --needed git cmake clang ninja protobuf-devel protobuf-compiler
+sudo pacman -S --needed git cmake clang ninja
 ```
 ---
 
@@ -97,8 +95,6 @@ without having to rebuild the project themselves.
 | Git | Any | Used for dependency fetching |
 | Ninja | Any | Optional, but faster than make|
 | Android Studio | Any | Recommended to install the latest version|
-| protobuf-devel | Any | Required during cmake compilation. |
-| protobuf-compiler | Any | Used to compile proto into c++ code. |
 
 > After installing Android Studio, open SDK Manager → SDK Tools, and make sure the following components are checked:
 > * NDK (Side by side)
