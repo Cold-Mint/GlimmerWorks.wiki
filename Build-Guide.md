@@ -1,5 +1,20 @@
 This document explains how to build **GlimmerWorks** on different platforms.
 
+## Establish a Local Mirror Repository
+
+If Git pulls are slow when running CMake, you can configure Git to use a local mirror by running the following commands:
+
+```
+git config --global url."http://localhost:3000/".insteadOf https://github.com/
+git config --global url."http://localhost:3000/skcms/".insteadOf https://skia.googlesource.com/
+```
+Note:
+In this setup, all required repositories are mirrored locally. Git will automatically redirect requests to the local mirror, reducing external network traffic and significantly improving clone and fetch speeds.
+
+
+
+You can use [Gitea](https://github.com/go-gitea/gitea) to create a local mirror repository.
+
 ---
 
 ## Linux Build
