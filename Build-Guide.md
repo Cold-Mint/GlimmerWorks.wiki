@@ -1,5 +1,9 @@
 This document explains how to build **GlimmerWorks** on different platforms.
 
+
+> The build directory path must only contain ASCII characters and avoid spaces or special symbols, as non-ASCII characters or unusual symbols can cause errors during the build process. It is strongly recommended to use a simple English-only path for both the project and build directories to ensure a smooth and error-free compilation.
+
+
 ## Establish a Local Mirror Repository
 
 If Git pulls are slow when running CMake, you can configure Git to use a local mirror by running the following commands:
