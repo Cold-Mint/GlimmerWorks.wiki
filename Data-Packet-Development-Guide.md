@@ -95,4 +95,3 @@ composable | Composable Item
 ability | Ability Item
 loot | Loot Table
 structure | Dynamic Structure
-prefab | Static Structure
