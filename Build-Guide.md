@@ -225,17 +225,13 @@ After installation is complete, open android studio to compile the apk.
 
 ## Windows Build
 
-### Donwload
+This part is written for cross-compilation from the Linux host to the Windows platform.
 
-[Jetbrains Clion](https://www.jetbrains.com/clion/)
-
-Clion will help you build your project.
-
-### Clone the repository
-
+Fedora
 ```
-git clone https://github.com/Cold-Mint/GlimmerWorks.git
+sudo dnf5 install mingw64-gcc-c++ mingw64-freetype mingw64-protobuf
 ```
 
-Clion will automatically execute CMakeLists.txt
-
+```
+cmake -B build -DCMAKE_TOOLCHAIN_FILE=mingw64.cmake -G Ninja -DCMAKE_BUILD_TYPE=Release
+```
