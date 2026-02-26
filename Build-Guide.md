@@ -39,13 +39,13 @@ You can use [Gitea](https://github.com/go-gitea/gitea) to create a local mirror 
 > If your Fedora version still uses the classic dnf command, simply replace dnf5 with dnf.
 Fedora 40+
 ```
-sudo dnf5 install git cmake clang ninja-build
+sudo dnf5 install git cmake clang ninja-build protobuf
 ```
 
 
 Fedora 39
 ```
-sudo dnf install git cmake clang ninja-build
+sudo dnf install git cmake clang ninja-build protobuf
 ```
 ### Ubuntu / Debian
 
