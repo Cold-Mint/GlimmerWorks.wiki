@@ -95,6 +95,8 @@ without having to rebuild the project themselves.
 
 ## Android Build
 
+>The document is outdated. We will make improvements to the Android compilation process in the future.
+
 ### Requirements
 
 | Tool | Minimum Version | Notes |
@@ -312,6 +314,8 @@ GlimmerWorks_0.1.0_Debug_linux.tar.xz
 
 
 ## Android 构建
+
+> 文档已过时，我们将在未来对安卓编译的流程进行改进。
 
 ### 要求
 
