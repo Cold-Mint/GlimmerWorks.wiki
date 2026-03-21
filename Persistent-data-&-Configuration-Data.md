@@ -1,7 +1,7 @@
-## 了解运行时数据和配置数据
+## 了解持久化数据和配置数据
 
 游戏中的组件包含两种数据成员。
-1. 运行时数据（需要序列化到存档内。）
+1. 持久化数据（需要序列化到存档内。）
 2. 配置数据（来自数据包。）
 
 举例来说：
@@ -21,21 +21,21 @@
 通过cli可生成toml的反系列化方法。这些方法可在数据包加载时被调用。用于从数据包读取配置数据。
 
 
-## 运行时数据
+## 持久化数据
 
 声明方式：
 
-请见[GlimmerWorksCli](https://github.com/Cold-Mint/GlimmerWorksCli)的ReadMe，genRunTime相关注解。
+请见[GlimmerWorksCli](https://github.com/Cold-Mint/GlimmerWorksCli)的ReadMe，genPersistence相关注解。
 
 通过cli可生成对应的Protocol Buffers(pb)定义文件。这些定义可以帮助游戏在加载和保存存档时，使用。
 
 ***
 
-## Understanding Runtime Data and Configuration Data
+## Understanding Persistent data and Configuration Data
 
 In-game components contain two types of data members:
 
-1. Runtime Data (needs to be serialized into save files).
+1. Persistent data (needs to be serialized into save files).
 2. Configuration Data (loaded from data packs).
 
 Example
@@ -52,10 +52,10 @@ Refer to the genConfig-related annotations in the ReadMe of [GlimmerWorksCli](ht
 
 The CLI can generate TOML deserialization methods, which are invoked during data pack loading to read configuration data from the data packs.
 
-## Runtime Data
+## Persistent data
 
 Declaration Method:
 
-Refer to the genRunTime-related annotations in the ReadMe of [GlimmerWorksCli](https://github.com/Cold-Mint/GlimmerWorksCli).
+Refer to the genPersistence-related annotations in the ReadMe of [GlimmerWorksCli](https://github.com/Cold-Mint/GlimmerWorksCli).
 
 The CLI can generate corresponding Protocol Buffers (PB) definition files, which are used by the game for loading and saving save files.
