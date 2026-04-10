@@ -220,7 +220,7 @@ This part is written for cross-compilation from the Linux host to the Windows pl
 
 Fedora
 ```
-sudo dnf5 install mingw64-gcc-c++ mingw64-freetype mingw64-protobuf
+sudo dnf5 install mingw64-gcc-c++ mingw64-freetype mingw64-protobuf mingw64-zlib-static
 ```
 
 ```
@@ -436,7 +436,7 @@ chmod +x uninstall.sh
 
 Fedora
 ```
-sudo dnf5 install mingw64-gcc-c++ mingw64-freetype mingw64-protobuf
+sudo dnf5 install mingw64-gcc-c++ mingw64-freetype mingw64-protobuf mingw64-zlib-static
 ```
 
 ```
