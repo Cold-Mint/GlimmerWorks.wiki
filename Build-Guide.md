@@ -32,7 +32,7 @@ You can use [Gitea](https://github.com/go-gitea/gitea) to create a local mirror 
 > If your Fedora version still uses the classic dnf command, simply replace dnf5 with dnf.
 Fedora 40+
 ```
-sudo dnf5 install git cmake clang ninja-build protobuf
+sudo dnf5 install git cmake clang ninja-build protobuf freetype-devel
 ```
 
 
@@ -262,7 +262,7 @@ git config --global url."http://localhost:3000/skcms/".insteadOf https://skia.go
 > 若你的 Fedora 版本仍使用传统的 dnf 命令，只需将命令中的 dnf5 替换为 dnf 即可。
 Fedora 40+
 ```
-sudo dnf5 install git cmake clang ninja-build protobuf
+sudo dnf5 install git cmake clang ninja-build protobuf freetype-devel
 ```
 Fedora 39
 ```
