@@ -51,7 +51,9 @@ Where:
 
 * `.toml`这是所需的文件扩展名。
 
-### Example
+**Example**
+
+**示例**
 
 ```
 starter_room.prefab.toml
