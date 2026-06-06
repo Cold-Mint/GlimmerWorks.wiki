@@ -1,4 +1,4 @@
-### 1.Overview
+## 1.Overview
 A Data Pack defines game content using the TOML format.
 
 一个数据包使用 TOML 格式来定义游戏内容。
@@ -7,7 +7,7 @@ All data packs must follow the structural and naming conventions described in th
 
 所有数据包都必须遵循本文件中描述的结构和命名规范，以确保与引擎的兼容性。
 
-### 2.File Format
+## 2.File Format
 
 All data files within a data pack:
 
@@ -25,7 +25,7 @@ All data files within a data pack:
 
 * **必须** 遵循规定的文件命名规范。
 
-### 3. File Naming Convention
+## 3. File Naming Convention
 
 All data files must follow the format:
 
@@ -63,7 +63,7 @@ Important: The file name is not used as the resource identifier inside the engin
 
 重要提示：文件名在引擎内部并不用作资源标识符。
 
-### 4. Required Root File
+## 4. Required Root File
 Each data pack **must** contain a `manifest.toml` file located in the root directory.
 
 每个数据包都**必须**包含位于根目录下的一个名为`manifest.toml`的文件。
