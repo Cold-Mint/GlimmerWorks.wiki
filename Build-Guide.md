@@ -58,15 +58,21 @@ sudo apt install git cmake clang ninja-build
 ```
 sudo pacman -S --needed git cmake clang ninja
 ```
+
 Clone the repository:
+
+克隆仓库：
 
 ```
 git clone https://github.com/Cold-Mint/GlimmerWorks.git
 cd GlimmerWorks 
 ```
 
->If Ninja is not installed, CMake will fall back to Make.
+> If Ninja is not installed, CMake will fall back to Make.
 In that case, replace ninja with make -j$(nproc).
+
+> 如果未安装 Ninja，CMake 将回退到 Make。  
+在这种情况下，请将 ninja 替换为 make -j$(nproc)。
 
 Build with CMake Release
 ```
