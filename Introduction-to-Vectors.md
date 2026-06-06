@@ -10,7 +10,7 @@ Tile-grid index coordinates measured in whole tile units (integer values). Used 
 
 瓦片格子索引坐标，以单个瓦片为单位（整数），用来定位地图瓦片行列；可换算为 WorldVector2D，专用于地图区块、瓦片碰撞检索，不直接参与屏幕渲染。
 
-## CameraVector2D
+## ScreenVector2D
 
 Absolute screen pixel coordinates, the sole input accepted by all rendering APIs. Calculated on-the-fly during rendering either from world/tile coordinates via camera transformation, or from normalized coordinates multiplied by screen dimensions. Must never be stored as persistent member variables inside UI or entity classes; reserved exclusively for temporary runtime calculation in render passes.
 
