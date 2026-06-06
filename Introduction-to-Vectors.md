@@ -15,3 +15,5 @@ Tile-grid index coordinates measured in whole tile units (integer values). Used 
 Absolute screen pixel coordinates, the sole input accepted by all rendering APIs. Calculated on-the-fly during rendering either from world/tile coordinates via camera transformation, or from normalized coordinates multiplied by screen dimensions. Must never be stored as persistent member variables inside UI or entity classes; reserved exclusively for temporary runtime calculation in render passes.
 
 屏幕像素绝对坐标，所有渲染接口唯一入参。由「世界坐标 / 瓦片坐标经相机运算」或「归一化坐标乘屏幕尺寸」实时计算得出，禁止作为 UI、实体类成员变量长期存储，仅渲染临时使用。
+
+## DesignVector2D
