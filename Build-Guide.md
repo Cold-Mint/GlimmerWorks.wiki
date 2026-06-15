@@ -98,6 +98,8 @@ cpack
 ```
 Running these commands will execute the build script, which automatically packages the compiled binary
 and all required resources into a compressed archive, for example:
+
+执行以下命令即可运行构建脚本，该脚本会自动将编译生成的程序文件以及全部所需资源打包为压缩包，示例如下：
 ```
 GlimmerWorks_0.1.0_Debug_linux.tar.xz
 ```
@@ -106,10 +108,14 @@ This archive can be easily shared with other players or testers —
 they only need to extract it and run the included executable to start playing,
 without having to rebuild the project themselves.
 
+这份压缩包可以很方便地分享给其他玩家或测试人员 —— 他们只需解压文件，运行包里自带的可执行程序就能直接游玩，无需自行重新编译构建项目。
+
 
 ## Android Build
 
 >The document is outdated. We will make improvements to the Android compilation process in the future.
+
+>本文档内容已过时。我们后续会对安卓平台的编译流程进行优化改进。
 
 ### Requirements
 
@@ -230,12 +236,25 @@ After installation is complete, open android studio to compile the apk.
 
 ## Windows Build
 
-This part is written for cross-compilation from the Linux host to the Windows platform.
+Download the IDE:
 
-Fedora
+下载IDE：
+
+https://visualstudio.microsoft.com/
+
+Optional module selection: Desktop development with C++
+
+可选模块选择 使用C++的桌面开发。
+
 ```
-sudo dnf5 install mingw64-gcc-c++ mingw64-freetype mingw64-protobuf mingw64-zlib-static
-cmake -B build -DCMAKE_TOOLCHAIN_FILE=mingw64.cmake -G Ninja -DCMAKE_BUILD_TYPE=Release
+"c:\program files\microsoft visual studio\18\community\common7\ide\commonextensions\microsoft\cmake\CMake\bin\cmake.exe" `
+>> -B "C:\Projects\GlimmerWorks\build" `
+>> -DCMAKE_CXX_COMPILER=cl `
+>> -DCMAKE_C_COMPILER=cl `
+>> -DCMAKE_BUILD_TYPE=Release `
+>> -S "C:\Projects\GlimmerWorks"
 ```
 
-***
+```
+& "c:\program files\microsoft visual studio\18\community\common7\ide\commonextensions\microsoft\cmake\CMake\bin\cmake.exe" --build "C:\Projects\GlimmerWorks\build" --config Release
+```
