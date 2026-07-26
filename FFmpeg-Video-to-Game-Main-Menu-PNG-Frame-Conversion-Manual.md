@@ -21,14 +21,14 @@ mkdir -p bg_frames
 ```
 2. 完整转码命令：固定15帧、1280×720分辨率、PNG最高无损压缩
 ```bash
-ffmpeg -i 输入视频.mp4 -vf fps=15,scale=1280:720 -compression_level 9 bg_frames/bg_%04d.png
+ffmpeg -i 输入视频.mp4 -vf fps=15,scale=1280:720 -compression_level 9 bg_frames/bg_%d.png
 ```
 3. 参数释义
 - `-i 输入视频.mp4`：源视频文件路径
 - `fps=15`：每秒输出15张画面，与引擎默认`target_fps=15`匹配
 - `scale=1280:720`：统一素材分辨率，不超出引擎`max_resolution`限制
 - `-compression_level 9`：PNG无损最高压缩，减小文件体积
-- `bg_%04d.png`：帧文件命名规则，四位数序号，引擎可自动读取
+- `bg_%d.png`：帧文件命名规则，引擎可自动读取
 
 ### English Instructions
 1. Create directory for frame images
@@ -37,21 +37,21 @@ mkdir -p bg_frames
 ```
 2. Full conversion command (export entire video, no time limit)
 ```bash
-ffmpeg -i input_video.mp4 -vf fps=15,scale=1280:720 -compression_level 9 bg_frames/bg_%04d.png
+ffmpeg -i input_video.mp4 -vf fps=15,scale=1280:720 -compression_level 9 bg_frames/bg_%d.png
 ```
 3. Parameter explanation
 - `-i input_video.mp4`: Path of source video
 - `fps=15`: Export 15 frames per second, match engine default `target_fps=15`
 - `scale=1280:720`: Standard resolution limit consistent with engine config `max_resolution`
 - `-compression_level 9`: Max lossless compression for PNG to reduce file size
-- `bg_%04d.png`: Naming rule for frame files, 4-digit serial number recognized by game engine
+- `bg_%d.png`: Naming rule for frame files, 4-digit serial number recognized by game engine
 
 ## 二、进阶1：仅截取前10秒视频（按需使用）
 ### 中文
 引擎配置存在`max_cycle_duration = 10`，加载时会自动忽略超过10秒时长的帧；
 如果你的视频很长，只想保留前10秒素材、减少图片数量，才使用这条截取命令。
 ```bash
-ffmpeg -i 输入视频.mp4 -ss 00:00:00 -t 10 -vf fps=15,scale=1280:720 -compression_level 9 bg_frames/bg_%04d.png
+ffmpeg -i 输入视频.mp4 -ss 00:00:00 -t 10 -vf fps=15,scale=1280:720 -compression_level 9 bg_frames/bg_%d.png
 ```
 - `-t 10`：限制仅截取前10秒画面
 
@@ -59,7 +59,7 @@ ffmpeg -i 输入视频.mp4 -ss 00:00:00 -t 10 -vf fps=15,scale=1280:720 -compres
 The engine config has `max_cycle_duration = 10`, frames exceeding 10 seconds will be skipped during loading.
 Use this command only if you want to cut long videos to 10 seconds to reduce file count.
 ```bash
-ffmpeg -i input_video.mp4 -ss 00:00:00 -t 10 -vf fps=15,scale=1280:720 -compression_level 9 bg_frames/bg_%04d.png
+ffmpeg -i input_video.mp4 -ss 00:00:00 -t 10 -vf fps=15,scale=1280:720 -compression_level 9 bg_frames/bg_%d.png
 ```
 - `-t 10`: Limit output to first 10 seconds of video
 
@@ -67,12 +67,12 @@ ffmpeg -i input_video.mp4 -ss 00:00:00 -t 10 -vf fps=15,scale=1280:720 -compress
 ### 中文
 原视频比例和16:9不匹配时，自动等比例缩放，空白区域填充深色背景，无拉伸；完整导出全片，无时长截断。
 ```bash
-ffmpeg -i 输入视频.mp4 -vf fps=15,scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:-1:-1:color=#10101a -compression_level 9 bg_frames/bg_%04d.png
+ffmpeg -i 输入视频.mp4 -vf fps=15,scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:-1:-1:color=#10101a -compression_level 9 bg_frames/bg_%d.png
 ```
 ### English
 Prevent image stretching for videos with non-16:9 aspect ratio, add dark padding bars automatically, export full video without time cut.
 ```bash
-ffmpeg -i input_video.mp4 -vf fps=15,scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:-1:-1:color=#10101a -compression_level 9 bg_frames/bg_%04d.png
+ffmpeg -i input_video.mp4 -vf fps=15,scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:-1:-1:color=#10101a -compression_level 9 bg_frames/bg_%d.png
 ```
 
 ## 四、辅助命令：查看视频原始参数
