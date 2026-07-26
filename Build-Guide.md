@@ -41,13 +41,13 @@ You can use [Gitea](https://github.com/go-gitea/gitea) to create a local mirror 
 
 Fedora 40+
 ```
-sudo dnf5 install git cmake clang ninja-build protobuf freetype-devel libpng-static
+sudo dnf5 install git cmake clang ninja-build protobuf freetype-devel libwebp-devel
 ```
 
 
 Fedora 39
 ```
-sudo dnf install git cmake clang ninja-build protobuf freetype-devel libpng-static
+sudo dnf install git cmake clang ninja-build protobuf freetype-devel libwebp-devel
 ```
 ### Ubuntu / Debian
 
