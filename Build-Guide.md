@@ -69,10 +69,12 @@ cd GlimmerWorks
 ```
 
 > If Ninja is not installed, CMake will fall back to Make.
-In that case, replace ninja with make -j$(nproc).
+In this case, replace `ninja` with `make -j$(nproc)`.
+Add `-DSNAPSHOT_BUILD=ON` if you need to build a snapshot version.
 
 > 如果未安装 Ninja，CMake 将回退到 Make。  
-在这种情况下，请将 ninja 替换为 make -j$(nproc)。
+在这种情况下，请将 `ninja` 替换为 `make -j$(nproc)`。
+如果需要构建快照版本请加上 `-DSNAPSHOT_BUILD=ON`
 
 Build with CMake Release
 ```
