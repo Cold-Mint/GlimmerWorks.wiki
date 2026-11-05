@@ -16,6 +16,9 @@ If Git pulls are slow when running CMake, you can configure Git to use a local m
 ```
 git config --global url."http://localhost:3000/".insteadOf https://github.com/
 git config --global url."http://localhost:3000/skcms/".insteadOf https://skia.googlesource.com/
+git config --global url."http://localhost:3000/chromium/".insteadOf https://chromium.googlesource.com/chromium/
+git config --global --add url."http://localhost:3000/chromium/".insteadOf https://chromium.googlesource.com/chromium/src/third_party/
+git config --global url."http://localhost:3000/chromium/linux-syscall-support".insteadOf https://chromium.googlesource.com/linux-syscall-support.git
 ```
 Note:
 
